@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog][keepachangelog], and this project adhe
 [Unreleased]
 ------------
 
+### Breaking
+
+- rename functions `isNonNullable` and `isNullable` to `isNonNullish` and `isNullish`
+
 ### Fixed
 
 - update the type predicate in `isFunction` function to match tested function type
