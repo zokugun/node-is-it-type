@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog][keepachangelog], and this project adheres to [Semantic Versioning][semver].
 
+[Unreleased]
+------------
+
+### Fixed
+
+- update the type predicate in `isFunction` function to match tested function type
+
 [v0.8.1] | 2026-04-08
 ---------------------
 
