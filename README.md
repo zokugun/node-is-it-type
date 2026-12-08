@@ -125,10 +125,10 @@ Quick Reference
 | `isNonEmptyRecord`        | Plain objects that own at least one key.                                                            |
 | `isNonEmptyString`        | Strings whose length is greater than `0`.                                                           |
 | `isNonNull`               | Values that are not strictly `null`.                                                                |
-| `isNonNullable`           | Values excluding both `null` and `undefined`.                                                       |
+| `isNonNullish`            | Values excluding both `null` and `undefined`.                                                       |
 | `isNonUndefined`          | Values that are not `undefined`.                                                                    |
 | `isNull`                  | Strict `null` checks.                                                                               |
-| `isNullable`              | Values that are either `null` or `undefined`.                                                       |
+| `isNullish`               | Values that are either `null` or `undefined`.                                                       |
 | `isNumber`                | Primitive numbers (including `NaN`/`Infinity`).                                                     |
 | `isNumberLike`            | Number or bigint primitives plus boxed `Number`/`BigInt` objects.                                   |
 | `isObject`                | Non-null objects that are not arrays.                                                               |
