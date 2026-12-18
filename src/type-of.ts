@@ -1,3 +1,5 @@
+import type { TypesLiteral } from './types.js';
+
 import { isAsyncFunction } from './is-async-function.js';
 import { isAsyncGenerator } from './is-async-generator.js';
 import { isConstructor } from './is-constructor.js';
@@ -8,7 +10,6 @@ import { isPromise } from './is-promise.js';
 import { isRecord } from './is-record.js';
 import { isRegExp } from './is-reg-exp.js';
 import { isSyncGenerator } from './is-sync-generator.js';
-import { type TypesLiteral } from './types.js';
 
 export function typeOf(item: unknown): TypesLiteral { // {{{
 	if(item === undefined) {

@@ -64,10 +64,10 @@ const kind = typeOf(value);
 
 switch(kind) {
     case 'array':
-        // Guaranteed array here
+        // `kind` identifies the category, but does not narrow `value`.
         break;
     case 'async-function':
-        await value();
+        // Handle an async function.
         break;
     default:
         // Handle primitives, records, promises, etc.
@@ -78,7 +78,7 @@ if(isType(value, 'date')) {
 }
 ```
 
-`typeOf` returns normalized descriptors beyond the native `typeof`, including: `array`, `record`, `date`, `error`, `node-error`, `promise`, `regexp`, `async-function`, `sync-function`, `constructor`, and `generator`, plus the standard primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`). Combine it with `isType` for expressive guards without duplicating comparison logic.
+`typeOf` returns normalized descriptors beyond the native `typeof`, including: `array`, `record`, `date`, `error`, `node-error`, `promise`, `regexp`, `async-function`, `sync-function`, `constructor`, and `generator`, plus the standard primitives (`undefined`, `null`, `boolean`, `number`, `bigint`, `string`, `symbol`). Use `typeOf` or `isType` to classify/check a value; these checks do not narrow its TypeScript type. For narrowing, use the specific predicates such as `isArray` and `isDate`.
 
 Quick Reference
 ---------------

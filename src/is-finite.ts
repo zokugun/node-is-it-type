@@ -1,5 +1,6 @@
+import type { Numeric } from '@zokugun/ts-type-lite';
+
 import { isNumberLike } from './is-number-like.js';
-import { type Numeric } from './types.js';
 
 function isFinite(item: unknown): boolean;
 function isFinite<T extends Numeric>(item: unknown): item is T;

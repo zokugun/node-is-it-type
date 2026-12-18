@@ -1,4 +1,4 @@
-import { type Primitive } from './types.js';
+import type { Primitive } from '@zokugun/ts-type-lite';
 
 export function isPrimitive(item: unknown): item is Primitive {
 	const type = typeof item;

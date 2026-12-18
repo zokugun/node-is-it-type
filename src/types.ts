@@ -1,13 +1,3 @@
-export type AsyncFunction = (...args: unknown[]) => Promise<unknown>;
-
-export type BoxedPrimitive = Boolean | BigInt | Number | String;
-
-export type Numeric = number | Number | bigint | BigInt;
-
-export type Primitive = boolean | bigint | number | string;
-
-export type SyncFunction = (...args: unknown[]) => Exclude<unknown, Promise<unknown>>;
-
 export type TypesLiteral = 'array' | 'async-function' | 'async-generator' | 'bigint' | 'boolean' | 'constructor' | 'error' | 'date' | 'node-error' | 'null' | 'number' | 'object' | 'promise' | 'record' | 'regexp' | 'string' | 'symbol' | 'sync-function' | 'sync-generator' | 'undefined';
 
 export enum Types {

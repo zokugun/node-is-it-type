@@ -1,7 +1,7 @@
+export type * from '@zokugun/ts-type-lite';
+
 export * from './is-actual-function.js';
 export * from './is-actual-object.js';
-export * from './is-array.js';
-export * from './is-boolean.js';
 export * from './is-array.js';
 export * from './is-async-function.js';
 export * from './is-async-generator.js';
